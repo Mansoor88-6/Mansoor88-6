@@ -72,12 +72,6 @@ Electron-based VPN with WireGuard/OpenVPN
 
 ---
 
-## 📊 GitHub Stats
-
-![Mansoor's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mansoor88-6&show_icons=true&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 - 📧 Email: mkniazi.886@gmail.com  
@@ -86,7 +80,7 @@ Electron-based VPN with WireGuard/OpenVPN
 
 ---
 
-## ⚡ Mindset
+## Mindset
 
 I prefer building **systems that actually matter** —  
 not just features, but things that scale, perform, and solve real problems.
