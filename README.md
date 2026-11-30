@@ -82,7 +82,7 @@ Electron-based VPN with WireGuard/OpenVPN
 
 ## Mindset
 
-I prefer building **systems that actually matter** —  
+I prefer building **systems that actually matter** 
 not just features, but things that scale, perform, and solve real problems.
 
 ---
