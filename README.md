@@ -75,8 +75,8 @@ Electron-based VPN with WireGuard/OpenVPN
 ## 🤝 Connect With Me
 
 - 📧 Email: mkniazi.886@gmail.com  
-- 💼 LinkedIn: (add your link here)  
-- 🌐 Portfolio: https://portfolio-site-lime-seven.vercel.app/  
+- 💼 LinkedIn: [Mansoor Ahmad Khan](https://www.linkedin.com/in/mansoor-ahmad-khan-bb7822172/)  
+- 🌐 Portfolio: [https://mansorkhan.com/](https://mansorkhan.com/)
 
 ---
 
