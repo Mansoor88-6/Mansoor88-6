@@ -2,7 +2,7 @@
 
 🚀 Full Stack Engineer | Systems Builder | Security-Focused Developer  
 
-I build **production-grade systems** — from real-time communication platforms to encryption infrastructure and OS-level tracking agents.
+I build **production-grade systems** from real-time communication platforms to encryption infrastructure and OS-level tracking agents.
 
 My focus is not just writing code, but designing **scalable, reliable, and secure systems**.
 
